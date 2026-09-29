@@ -50,15 +50,22 @@ const projects: Project[] = [
   },
   {
     title: "OfficeAssistant-AI",
-    category: "Multi-Agent Workflow",
+    category: "LangGraph Multi-Agent Workflow · v2.0",
     badgeColor: "text-sky-400 bg-sky-950/60 border-sky-800/40",
-    description: "Autonomous workplace executive agent handling end-to-end email triage and composition. Structured around a multi-stage cognitive pattern: planner agents structure content, executor agents call mailbox functions, and a verification agent validates critical messages before dispatch.",
-    features: [
-      "Mailbox triage & natural language comprehension",
-      "Plan-and-Execute reasoning pattern",
-      "Verification guardrails & tool-use function calls"
+    description: "Email orchestration assistant rebuilt on LangChain + LangGraph. A planner agent breaks each request into dependent sub-tasks and fans them out with Send to specialised inbox, explain and compose sub-agents, running independent tasks in parallel. Every outgoing email pauses the graph with interrupt() for human approval before it is sent.",
+    highlights: [
+      { icon: "fa-diagram-project", label: "LangGraph" },
+      { icon: "fa-link", label: "LangChain" },
+      { icon: "fa-user-check", label: "Human-in-the-Loop" },
+      { icon: "fa-users-gear", label: "Multi-Agent" }
     ],
-    tags: ["Python", "Function Calling", "Multi-Agent", "Automation"],
+    features: [
+      "HITL approval gate: approve, edit, request changes or cancel",
+      "Planner → dependency-aware parallel sub-agents via Send",
+      "Email explainer: intent, deadlines, action items & risk flags",
+      "Registry-driven sub-agents & tools with checkpointed threads"
+    ],
+    tags: ["LangGraph", "LangChain", "Google Gemini", "Pydantic", "Gmail IMAP/SMTP", "Streamlit"],
     github: "https://github.com/KirollosTadros/OfficeAssistant-AI",
     videoSrc: `${import.meta.env.BASE_URL.replace(/\/$/, '')}/AI-Office-Assistant-Demo.mp4`
   },
@@ -148,7 +155,7 @@ const projects: Project[] = [
         Engineering <span class="bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">Autonomous AI Agents</span> & Scalable Systems.
       </h1>
       <p class="text-lg text-slate-400 leading-relaxed mb-8">
-        Hi, I'm <span class="text-slate-100 font-semibold">Kirollos Henry</span>. I specialize in multi-agent orchestration with LangGraph, Text-to-SQL pipelines, and advanced Active RAG systems.
+        Hi, I'm <span class="text-slate-100 font-semibold">Kirollos Henry</span>. I specialize in multi-agent orchestration with <span class="text-slate-200">LangGraph & LangChain</span>, <span class="text-slate-200">human-in-the-loop</span> agent workflows, Text-to-SQL pipelines, and advanced Active RAG systems.
       </p>
       <div class="flex flex-wrap gap-4">
         <a href="#projects" class="px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition flex items-center gap-2">
