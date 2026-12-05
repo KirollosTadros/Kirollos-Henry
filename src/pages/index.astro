@@ -14,6 +14,29 @@ interface Project {
 
 const projects: Project[] = [
   {
+    title: "OmniCare Assistant",
+    category: "AI Insurance System · LangGraph + RAG",
+    badgeColor: "text-teal-400 bg-teal-950/60 border-teal-800/40",
+    description: "Customer assistant for a fictional insurer that answers policy coverage questions with section-cited RAG, looks up claim status, and files new claims. A LangGraph agent on Gemini sits behind a two-layer prompt-injection guard, and every claim submission pauses with interrupt() for user confirmation. FastAPI backend and Streamlit chat + voice UI, shipped with one docker compose up.",
+    highlights: [
+      { icon: "fa-diagram-project", label: "LangGraph" },
+      { icon: "fa-shield-halved", label: "Prompt-Injection Guard" },
+      { icon: "fa-user-check", label: "Human-in-the-Loop" },
+      { icon: "fa-magnifying-glass", label: "RAG" },
+      { icon: "fa-microphone", label: "Voice Mode" }
+    ],
+    features: [
+      "Regex + LLM structured-output guard with history scrubbing",
+      "HITL claim confirmation via interrupt() & checkpointed resume",
+      "Section-based chunking with metadata-driven citations",
+      "Pydantic-validated claims with locked atomic writes",
+      "Push-to-talk voice: Gemini transcription + gTTS replies"
+    ],
+    tags: ["LangGraph", "LangChain", "Google Gemini", "FastAPI", "ChromaDB", "Sentence-Transformers", "Pydantic", "Streamlit", "gTTS", "Docker Compose", "Pytest"],
+    github: "https://github.com/KirollosTadros/omnicare-assistant",
+    videoSrc: `${import.meta.env.BASE_URL.replace(/\/$/, '')}/OmniCare-Demo.mp4`
+  },
+  {
     title: "Research-AI",
     category: "LangGraph Multi-Agent Research",
     badgeColor: "text-amber-400 bg-amber-950/60 border-amber-800/40",
@@ -155,7 +178,7 @@ const projects: Project[] = [
         Engineering <span class="bg-gradient-to-r from-sky-400 via-indigo-400 to-purple-400 bg-clip-text text-transparent">Autonomous AI Agents</span> & Scalable Systems.
       </h1>
       <p class="text-lg text-slate-400 leading-relaxed mb-8">
-        Hi, I'm <span class="text-slate-100 font-semibold">Kirollos Henry</span>. I specialize in multi-agent orchestration with <span class="text-slate-200">LangGraph & LangChain</span>, <span class="text-slate-200">human-in-the-loop</span> agent workflows, Text-to-SQL pipelines, and advanced Active RAG systems.
+        Hi, I'm <span class="text-slate-100 font-semibold">Kirollos Henry</span>. I specialize in multi-agent orchestration with <span class="text-slate-200">LangGraph & LangChain</span>, <span class="text-slate-200">human-in-the-loop</span> agent workflows, <span class="text-slate-200">prompt-injection guardrails</span>, Text-to-SQL pipelines, and advanced Active RAG systems with <span class="text-slate-200">ChromaDB</span> — shipped as production-ready <span class="text-slate-200">FastAPI</span> services with <span class="text-slate-200">Docker</span>.
       </p>
       <div class="flex flex-wrap gap-4">
         <a href="#projects" class="px-6 py-3 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition flex items-center gap-2">
@@ -171,7 +194,7 @@ const projects: Project[] = [
   <main id="projects" class="max-w-6xl mx-auto px-6 py-16">
     <div class="flex items-center justify-between border-b border-slate-800 pb-4 mb-12">
       <h2 class="text-2xl font-bold text-slate-100">Featured AI Implementations</h2>
-      <span class="font-mono text-xs text-slate-500">06 Total Builds</span>
+      <span class="font-mono text-xs text-slate-500">07 Total Builds</span>
     </div>
 
     <div class="space-y-12">
